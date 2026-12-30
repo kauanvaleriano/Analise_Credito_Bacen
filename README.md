@@ -11,5 +11,6 @@
 *Modalidade (PF): O que mais puxou a inadimplência do Brasileiro foi Outros crédito liderando com uma taxa de 10,92%, seguido pelo Cartão de Crédito 8,66% e Emprestimo sem consignação 8,62% logo em seguida jundo do Cartão de Crédito.
 
 ##Gráficos:
-![Ranking Modalidades PF](reports/figures/reports/figures/taxa_inadimplencia_por_modalidade_pf.png)
-![Evolução PF vs PJ](reports/figures/reports/figures/evolução_inadimplencia_pf_vs_pj.png)
+![Ranking Modalidades PF](reports/figures/taxa_inadimplencia_por_modalidade_pf.png)
+
+![Evolução PF vs PJ](reports/figures/evolução_inadimplencia_pf_vs_pj.png)
